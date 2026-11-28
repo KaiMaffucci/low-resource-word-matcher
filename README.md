@@ -4,7 +4,7 @@ A writing similarity matcher/detector for finding cognates and writing variants 
 **Navigation guide**
  - To view copyright and sovereignty notices, keep scrolling in this README.
  - To learn how to use the software, scroll even further.
- - To look at the dataset, testing process, and findings/discussion for the results of the Cherokee version, check the `data` directory (contained within the `data` directory to maintain clarity about copyright).
+ - To look at the dataset, testing process, findings/discussion, and the final paper for the results of the Cherokee version, check the `data` directory (written pieces are contained within the `data` directory to maintain clarity about copyright).
  - To look at the code, look at all of the other directories (I recommend starting with `main.py` in the root of this repository). 
 
 ## Important Copyright Information
